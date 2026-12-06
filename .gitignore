@@ -1,0 +1,6 @@
+kit/
+kit.tgz
+competition.json
+requirements.json
+__pycache__/
+*.pyc
